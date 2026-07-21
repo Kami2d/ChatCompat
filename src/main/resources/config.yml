@@ -1,0 +1,37 @@
+# ==================================================
+# ChatCompat - Configurações
+# ==================================================
+
+# Raio do chat local (em blocos)
+local-chat-radius: 15
+
+# Formato das mensagens
+# Placeholders: {player}, {message}, {prefix}, {suffix}, {group}
+# {prefix} e {suffix} vêm do LuckPerms (se instalado)
+local-format: "{prefix}&7[L] &f{player}{suffix}&7: &f{message}"
+global-format: "{prefix}&6[G] &6{player}{suffix}&6: &f{message}"
+tell-format: "{prefix}&d[Tell] &d{player}{suffix} &7-> &d{target}&7: &f{message}"
+
+# Item consumido para chat global (/g)
+# Use MATERIAL name do Spigot: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+global-cost-material: PAPER
+global-cost-amount: 1
+
+# Item consumido para /tell
+tell-cost-material: PAPER
+tell-cost-amount: 1
+
+# Papagaio do /tell
+# Entidade que spawna ao receber tell
+parrot-entity: PARROT
+
+# Se o papagaio dropa livro ao morrer
+parrot-drop-written-book: true
+
+# Esconder notificações de conquistas de outros jogadores?
+# Se true, só o próprio jogador vê a própria conquista
+hide-other-advancements: true
+
+# Esconder mensagens de entrada/saída de jogadores?
+# Se true, esconde as mensagens "player joined/left"
+hide-join-quit-messages: true

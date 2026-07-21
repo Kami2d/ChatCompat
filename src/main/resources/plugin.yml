@@ -1,0 +1,21 @@
+main: com.chatcompat.use.ChatCompat
+version: 1.0.0
+name: ChatCompat
+author: kamee2d
+description: Chat system with local, global, and tell messaging.
+api-version: 1.20
+softdepend: [LuckPerms]
+
+commands:
+  g:
+    description: Envia uma mensagem global (consome papel)
+    usage: /g <mensagem>
+  tell:
+    aliases: [msg, whisper, pm]
+    description: Envia uma mensagem privada (consome papel, spawna papagaio com livro)
+    usage: /tell <jogador> <mensagem>
+  hat:
+    description: Move o item da mão para a cabeça
+    usage: /hat
+
+
